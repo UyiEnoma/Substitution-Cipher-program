@@ -1,0 +1,2 @@
+The purpose of this program is to handle the decryption of a given cypher and decrypt it using the substitution cypher. The first step used is the frequency table list. This is used since certain letters are used more than other languages in the English Language.
+After this inital step, manually go letter by letter to find which change makes sense. This is done repeatedly until all the letters are decrypted.
